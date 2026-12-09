@@ -264,8 +264,7 @@ Azure VM is running and reachable through RDP.
 
 11. Temporary write permission on ost-config.php has been removed.
 
-
-
+<h2>End of Lab</h2>
 
 
 
