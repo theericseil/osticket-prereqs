@@ -4,26 +4,25 @@
 </p>
 
 <h1>osTicket - Prerequisites and Installation</h1>
-This tutorial outlines the prerequisites and installation of the open-source help desk ticketing system osTicket.<br />
+This outline goes over the presetup for installing the oSTicket system: Setting up a Microsoft Azure account, Setting up a virtual machine, then logging into the remote desktop, installing certain criteria to get the osTicket system up and running, then making sure things are connected and installed properly.
 
 <h2>Environments and Technologies Used</h2>
 
-- Microsoft Azure (Virtual Machines/Compute)
+- Microsoft Azure (Virtual Machines)
 - Remote Desktop
 - Internet Information Services (IIS)
 
 <h2>Operating Systems Used </h2>
 
-- Windows 10</b> (21H2)
+- Windows Server 2022
 
 <h2>List of Prerequisites</h2>
 
-- Item 1
-- Item 2
-- Item 3
-- Item 4
-- Item 5
-
+- Microsoft Azure Account
+- Virtual Machine (Setup via Azure)
+ -Remote Desktop System (To login into the virtual machine)
+- Specific programs (IIS, PHP, MySQL, rewrite, etc) installed inside Remote Desktop
+  
 <h2>Installation Steps</h2>
 
 <p>
