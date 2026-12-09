@@ -40,7 +40,7 @@ Objective: To create a Windows Server that hosts IIS, PHP, MySQL, and osTicket.
 
 Objective: Download installers under the virtual machine
 
-Create a file called C://Labfiles to save all files and programs required for OSticket
+1.Create a file called C://Labfiles to save all files and programs required for OSticket
 
 <h3>Part 3- Install IIS & CGI</h3>
 
@@ -117,6 +117,116 @@ extension=openssl
 extension=pdo_mysql
 
 extension=zip
+
+Save php.ini.
+
+Open IIS Manager. Select the server name > PHP Manager > Register new PHP version.
+
+ Browse to and select:
+C:\PHP\php-cgi.exe
+
+Open an elevated PowerShell window and run:
+C:\PHP\php.exe -v
+
+Then verify the modules you enabled:
+
+C:\PHP\php.exe -m
+
+Restart IIS:
+iisreset
+
+<h3>Part 6- Install MySQL 8.0</h3>
+
+Objective: Install the database engine osTicket will use.
+
+1. Launch the installer.
+
+2. Choose Server Only. This lab installs HeidiSQL separately, so no need for the full Developer Default package.
+
+3. Select Execute and allow the installer to install MySQL Server.
+
+4. Apply the configuration and finish the installer.
+
+5. Open PowerShell and confirm the service is running:
+
+   Get-Service MySQL80
+
+<h3>Part 7- Create the osTicket database and application account</h3>
+
+Objective: Use HeidiSQL to create a dedicated database & least-privilege account for osTicket.
+
+1. Open HeidiSQL and create a new session.
+
+2. Configure the session
+
+3. Select Open to connect.
+
+4. Open a new query tab and run the following SQL. Replace the placeholder password with a strong password you create for the application account:
+
+CREATE DATABASE osticket
+  CHARACTER SET utf8mb4
+  COLLATE utf8mb4_unicode_ci;
+
+CREATE USER 'osticket_user'@'localhost'
+  IDENTIFIED BY 'REPLACE_WITH_A_STRONG_PASSWORD';
+
+GRANT ALL PRIVILEGES ON osticket.*
+
+TO 'osticket_user'@'localhost';
+
+FLUSH PRIVILEGES;
+
+5. Create a second HeidiSQL session to test the new account:
+
+6. Open the connection and confirm the osticket database is visible.
+
+<h3>Part 8-Install the osTicket application files</h3>
+
+Objective: Place osTicket under the IIS web root and prepare the configuration file.
+
+1. Extract the ZIP file provided in the lesson
+
+2. Inside the extracted osTicket package, locate the upload folder.
+
+3. Copy the upload folder to:
+
+C:\inetpub\wwwroot
+
+4. Rename the copied upload folder to:
+
+osTicket
+
+5. Confirm the application now exists at:
+
+C:\inetpub\wwwroot\osTicket
+
+6. Open:
+
+C:\inetpub\wwwroot\osTicket\include
+
+7. Copy ost-sampleconfig.php and rename the copy to ost-config.php.
+
+8. Temporarily grant IIS write access to ost-config.php:
+
+Right-click ost-config.php > Properties > Security > Edit > Add.
+Enter IIS_IUSRS and select Check Names.
+Grant “Full Control” permission. 
+Apply the change.
+
+9.Restart IIS:
+
+iisreset
+
+10. Open Edge and browse to:
+
+http://localhost/osTicket
+
+
+
+
+
+
+
 
 
 
