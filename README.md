@@ -25,6 +25,8 @@ This outline goes over the presetup for installing the oSTicket system: Setting 
   
 <h2>Installation Steps</h2>
 
+Part 1- Deploy The Azure VM
+
 <p>
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
