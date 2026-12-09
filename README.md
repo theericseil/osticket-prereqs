@@ -221,6 +221,49 @@ iisreset
 
 http://localhost/osTicket
 
+<h3>Part 9- </h3>
+
+Objective: Use the installer as a validation tool for IIS/PHP before creating the help desk.
+
+Review the prerequisite page. Focus first on items marked as required. If an extension is missing:
+
+1. Open C:\PHP\php.ini as Administrator.
+
+2. Uncomment the matching extension line.
+
+3. Save the file.
+
+4. Run iisreset from an elevated PowerShell or Command Prompt.
+
+5. Refresh the osTicket prerequisite page.
+
+*At this point, the osTicket page should pop up as expected- Up & running. If it doesn't, review the troubleshooting guide to see why it's not
+
+Checklist to ensure OSTicket database is running properly:
+
+Azure VM is running and reachable through RDP.
+1. IIS serves http://localhost.
+
+2. PHP 8.4.17 is registered with IIS.
+
+3. Required PHP extensions are enabled.
+
+4. MySQL80 is running.
+
+5. osticket database exists.
+
+6. osticket_user can access the osticket database.
+
+7. osTicket 1.18.2 is installed successfully.
+
+8. Staff Control Panel login works.
+
+9. End-user portal loads.
+
+10. Setup directory is deleted.
+
+11. Temporary write permission on ost-config.php has been removed.
+
 
 
 
