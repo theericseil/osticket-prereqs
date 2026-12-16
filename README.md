@@ -37,6 +37,8 @@ Objective: To create a Windows Server that hosts IIS, PHP, MySQL, and osTicket.
 3. Imbound import rules: Allow RDP (TCP 3389)
 
 
+<img src="Images/virtual machines-03.png" alt="osTicket logo"/>
+<img src="Images/virtual machines-02.png" alt="osTicket logo"/>
 <img src="Images/virtual machines-01.png" alt="osTicket logo"/>
 
 <h3>Part 2- Prepare The Windows Server</h3>
