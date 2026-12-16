@@ -142,8 +142,6 @@ iisreset
 
 <h3>Part 6- Install MySQL 8.0</h3>
 
-<img src="Images/osticket-post2.png" alt="osTicket logo"/>
-
 Objective: Install the database engine osTicket will use.
 
 1. Launch the installer.
