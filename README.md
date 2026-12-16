@@ -7,9 +7,6 @@
 This outline goes over the presetup for installing the oSTicket system: Setting up a Microsoft Azure account, Setting up a virtual machine, then logging into the remote desktop, installing certain criteria to get the osTicket system up and running, then making sure things are connected and installed properly.
 
 
-<img src="Images/virtual machines-01.png" alt="osTicket logo"/>
-
-
 Reference: CourseCareers Lab Lab 1: Preinstallation & OSTicket System Setup
 
 <h2>Environments and Technologies Used</h2>
@@ -38,6 +35,9 @@ Objective: To create a Windows Server that hosts IIS, PHP, MySQL, and osTicket.
 1. Login into the Microsoft Azure account,
 2. Create a virtual machine < Select it under a resource group (run by a subscription)
 3. Imbound import rules: Allow RDP (TCP 3389)
+
+
+<img src="Images/virtual machines-01.png" alt="osTicket logo"/>
 
 <h3>Part 2- Prepare The Windows Server</h3>
 
