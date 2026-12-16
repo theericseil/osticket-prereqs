@@ -4,10 +4,10 @@
 </p>
 
 <h1>osTicket - Prerequisites and Installation</h1>
-This outline goes over the presetup for installing the oSTicket system: Setting up a Microsoft Azure account, Setting up a virtual machine, then logging into the remote desktop, installing certain criteria to get the osTicket system up and running, then making sure things are connected and installed properly.
+This outline goes over the presetup for installing the OSTicket system: Setting up a Microsoft Azure account, Setting up a virtual machine, then logging into the remote desktop, installing certain criteria to get the osTicket system up and running, then making sure things are connected and installed properly.
 
 
-Reference: CourseCareers Lab Lab 1: Preinstallation & OSTicket System Setup
+Reference: CourseCareers Lab 1: Preinstallation & OSTicket System Setup
 
 <h2>Environments and Technologies Used</h2>
 
